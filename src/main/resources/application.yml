@@ -1,0 +1,27 @@
+spring:
+ application:
+   name: Product Microservice
+management:
+    endpoints:
+        web:
+            exposure:
+                include: "*"
+            base-path: /manage
+
+
+#  data:
+#    mongodb:
+#      authentication-database: admin
+#      username: owode
+#      password: owode
+#      host: localhost
+#      port: 27017
+#      database: shopping
+
+#  servlet:
+#    multipart:
+#      max-file-size: 256MB
+#      max-request-size: 256MB
+#      enabled: true
+# server:
+#  port: 8080
